@@ -3,7 +3,8 @@
 <p>Learn Python from absolute basics, develop programming skills, solve beginner exercises, and independently build small working programs.</p>
 
 <h3>Requiremnets<h3>
-  -
+  - Python 3.15.3
+  - Visual Studio Code Editor
 <h3> Environment Setup</h3>
 <p>
 1.Install Python<br>
