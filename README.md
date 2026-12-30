@@ -73,7 +73,7 @@ Learn Python from absolute basics, develop programming skills, and independently
 5. Factorial
 6. Reverse a Number
 7. Print all elements in a list using a function
-8. create a while loop that asks the user to guess a sceret number and countinues until the correct number
+8. Create a while loop that asks the user to guess a sceret number and countinues until the correct number
 
 ## Tools Used
 
