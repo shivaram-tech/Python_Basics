@@ -1,7 +1,8 @@
+def factorial(a):
+    fact=1
+    for i in range(1,1+a):
+        fact*=i
+    print(fact)
 
-Heroes=["thor","spiderman","ironman","captain america","spiderman"]
-dulplicates=[]
-for item in Heroes:
-    if item not in dulplicates:
-        dulplicates.append(item)
-print(dulplicates)
+num=int(input("Enter a number: "))
+factorial(num)
