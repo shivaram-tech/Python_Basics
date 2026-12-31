@@ -1,17 +1,7 @@
-n1=int(input("Enter first number:"))
-n2=int(input("Enter second number:"))
-operator=input("Chose a operator (+,-,*,/):")
 
-if operator =="+":
-    print(n1+n2)
-elif operator =="-":
-    print(n1-n2)
-elif operator =="*":
-    print(n1*n2)
-elif operator =="/":
-    if n2 !=0:
-        print(n1/n2)
-    else:
-        print("Cannot divisible by zero")
-else:
-    print("Invalid operator")
+Heroes=["thor","spiderman","ironman","captain america","spiderman"]
+dulplicates=[]
+for item in Heroes:
+    if item not in dulplicates:
+        dulplicates.append(item)
+print(dulplicates)
