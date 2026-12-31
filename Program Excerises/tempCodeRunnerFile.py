@@ -1,8 +1,9 @@
-def factorial(a):
-    fact=1
-    for i in range(1,1+a):
-        fact*=i
-    print(fact)
-
 num=int(input("Enter a number: "))
-factorial(num)
+rev=0
+while num>0:
+    digit=num % 10  # reminder 4
+    rev= rev *10 + digit  # 0*10 +4 =4
+    num=num // 10  # 1234 // =123
+print(rev)  #4321
+
+
